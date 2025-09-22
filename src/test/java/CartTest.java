@@ -34,10 +34,10 @@ public class CartTest {
             String buttonTextAfter = cartButton.getText();
 
             if (buttonTextAfter.equals("Remove")) {
-                System.out.println("✅ TEST PASSED! Product was added to cart");
+                System.out.println("TEST PASSED! Product was added to cart");
                 System.out.println("Button changed from '" + buttonTextBefore + "' to '" + buttonTextAfter + "'");
             } else {
-                System.out.println("❌ Button text didn't change as expected");
+                System.out.println("Button text didn't change as expected");
             }
 
             WebElement cartLink = driver.findElement(By.className("shopping_cart_link"));
@@ -48,20 +48,20 @@ public class CartTest {
 
             String currentUrl = driver.getCurrentUrl();
             if (currentUrl.contains("cart.html")) {
-                System.out.println("✅ Successfully navigated to cart page");
+                System.out.println("Successfully navigated to cart page");
 
                 try {
                     WebElement productInCart = driver.findElement(By.className("inventory_item_name"));
-                    System.out.println("✅ Product in cart: " + productInCart.getText());
+                    System.out.println("Product in cart: " + productInCart.getText());
                 } catch (Exception e) {
-                    System.out.println("❌ No products found in cart");
+                    System.out.println("No products found in cart");
                 }
             }
 
             Thread.sleep(3000);
 
         } catch (Exception e) {
-            System.out.println("❌ An error occurred: " + e.getMessage());
+            System.out.println("An error occurred: " + e.getMessage());
         } finally {
             driver.quit();
             System.out.println("Browser closed");

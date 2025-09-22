@@ -32,16 +32,16 @@ public class LoginTest {
 
             WebElement pageTitle = driver.findElement(By.className("title"));
             if (pageTitle.isDisplayed()) {
-                System.out.println("✅ TEST PASSED! Login successful!");
+                System.out.println("TEST PASSED! Login successful!");
                 System.out.println("We are on page: " + pageTitle.getText());
             } else {
-                System.out.println("❌ TEST FAILED! Login failed!");
+                System.out.println("TEST FAILED! Login failed!");
             }
 
             Thread.sleep(3000);
 
         } catch (Exception e) {
-            System.out.println("❌ An error occurred: " + e.getMessage());
+            System.out.println("An error occurred: " + e.getMessage());
         } finally {
             driver.quit();
             System.out.println("Browser closed");
